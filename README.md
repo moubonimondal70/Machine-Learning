@@ -1,2 +1,2 @@
 # Machine-Learning
-ML class
+Day to day learning in ML class
